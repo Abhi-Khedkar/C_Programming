@@ -57,7 +57,8 @@ void InsertFirst(PPNODE Head, int iNo)
 ////////////////////////////////////////////////////////////////////////////////
 int SearchFirstOcc(PNODE Head, int iNo)
 {
-    int iPos = 1;
+    int iPos = 0;
+    iPos = 1;
 
     while(Head != NULL)
     {
