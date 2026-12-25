@@ -10,7 +10,7 @@ struct node
 {
     int Data;
     struct node *Next;
-};
+}; 
 
 typedef struct node NODE;
 typedef struct node *PNODE;
